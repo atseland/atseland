@@ -8,4 +8,4 @@ In December 2022 I watched a language model write the algorithms I was specialis
 
 Before that, I was a physics and mathematics teacher, an assistant principal and a textbook author. From the classroom I bring the understanding that comprehension, mastery and curiosity go hand in hand. That is why I always think about usefulness and about removing friction for the people who will use the solution. I rarely accept the initial conditions without digging in to understand them. Right now I am especially curious about ontologies and data as a service.
 
-📍 Drammen, Norway · [LinkedIn](https://www.linkedin.com/in/aleksander-trovum-seland-7a2762178/)
+📍 Drammen, Norway · [LinkedIn](https://www.linkedin.com/in/atseland/)
