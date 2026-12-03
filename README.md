@@ -10,4 +10,6 @@ Working with AI is always a balance between discipline and a strong wish for res
 
 These days I design long runs that deliver more and more on their own. I love the thought of how much human capacity we can unlock when repetitive work can be moved to machines in a safe way, with checkpoints along the way and escalation to a human when needed. I picture a future where we can be strategists to a greater degree and think big, and let the machines help us get where we want to go.
 
+And when I am not in the AI bubble, I am into crystal hunting in nature, DJing, trips to the cinema and the One Piece trading card game. A bit of everything!
+
 📍 Drammen, Norway · [LinkedIn](https://www.linkedin.com/in/atseland/)
